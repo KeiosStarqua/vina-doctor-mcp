@@ -39,6 +39,7 @@ Thin HTTP proxy — no business logic. Translates MCP tool calls into AI Engine 
 | `process_audio_url` | Audio URL → full pipeline → SOAP report | Optional |
 | `get_consultation_status` | Poll async job status | No |
 
+Core objective: A Vietnamese doctor can open Prompt Opinion, call the vina-doctor tool, receive a Vietnamese SOAP response within 60 seconds — and see that this is a product built by Vietnamese people, for Vietnamese people.
 ## Quick start
 
 ```bash
@@ -69,7 +70,7 @@ uv run pytest tests/ -v
 
 Follows [SHARP spec](https://sharponmcp.com/) for FHIR context propagation via HTTP headers. Tools that support FHIR context will use patient data when available, and gracefully degrade when headers are absent.
 
-## Hackathon
+## The Healthcare AI Endgame
 
 **Agents Assemble — The Healthcare AI Endgame** (Prompt Opinion)
 - Deadline: 11 May 2026
